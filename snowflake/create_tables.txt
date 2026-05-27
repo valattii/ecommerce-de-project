@@ -1,0 +1,59 @@
+-- Snowflake Setup Script
+-- Run this in Snowflake Worksheet before running the pipeline
+
+-- Create warehouse
+CREATE WAREHOUSE IF NOT EXISTS COMPUTE_WH
+  WAREHOUSE_SIZE = 'X-SMALL'
+  AUTO_SUSPEND = 60
+  AUTO_RESUME = TRUE;
+
+USE WAREHOUSE COMPUTE_WH;
+
+-- Create database
+CREATE DATABASE IF NOT EXISTS ECOMMERCE_DW;
+USE DATABASE ECOMMERCE_DW;
+USE SCHEMA PUBLIC;
+
+-- dim_customer
+CREATE TABLE IF NOT EXISTS dim_customer (
+    customer_id   VARCHAR(20),
+    name          VARCHAR(100),
+    city          VARCHAR(50),
+    state         VARCHAR(50),
+    age_group     VARCHAR(20),
+    segment       VARCHAR(20)
+);
+
+-- dim_product
+CREATE TABLE IF NOT EXISTS dim_product (
+    product_id    VARCHAR(20),
+    name          VARCHAR(100),
+    category      VARCHAR(50),
+    subcategory   VARCHAR(50),
+    brand         VARCHAR(50),
+    price         FLOAT
+);
+
+-- dim_date
+CREATE TABLE IF NOT EXISTS dim_date (
+    date_id       VARCHAR(10),
+    date          DATE,
+    day           INTEGER,
+    month         INTEGER,
+    quarter       VARCHAR(5),
+    year          INTEGER,
+    is_weekend    BOOLEAN
+);
+
+-- fact_orders
+CREATE TABLE IF NOT EXISTS fact_orders (
+    order_id      VARCHAR(20),
+    customer_id   VARCHAR(20),
+    product_id    VARCHAR(20),
+    date_id       VARCHAR(10),
+    amount        FLOAT,
+    quantity      INTEGER,
+    discount      FLOAT,
+    order_value   FLOAT,
+    status        VARCHAR(20)
+);

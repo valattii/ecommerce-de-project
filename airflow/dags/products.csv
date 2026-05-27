@@ -1,0 +1,21 @@
+product_id,name,category,subcategory,brand,price
+PROD-001,iPhone 15,Electronics,Mobile,Apple,79999
+PROD-002,Samsung Galaxy S23,Electronics,Mobile,Samsung,54999
+PROD-003,Nike Air Max,Fashion,Footwear,Nike,8999
+PROD-004,Levis 511 Jeans,Fashion,Clothing,Levis,3499
+PROD-005,Instant Pot,Kitchen,Appliances,Instant Pot,6999
+PROD-006,The Alchemist,Books,Fiction,Paulo Coelho,299
+PROD-007,Yoga Mat,Sports,Fitness,Decathlon,1299
+PROD-008,boAt Rockerz 450,Electronics,Audio,boAt,1499
+PROD-009,Kurkure,Groceries,Snacks,PepsiCo,20
+PROD-010,Titan Watches,Accessories,Watches,Titan,4999
+PROD-011,MacBook Air M2,Electronics,Laptop,Apple,114999
+PROD-012,HP Pavilion,Electronics,Laptop,HP,54999
+PROD-013,Adidas T-Shirt,Fashion,Clothing,Adidas,1299
+PROD-014,Prestige Cooker,Kitchen,Cookware,Prestige,1899
+PROD-015,Atomic Habits,Books,Self-Help,James Clear,399
+PROD-016,Cricket Bat,Sports,Cricket,SS,2499
+PROD-017,JBL Speaker,Electronics,Audio,JBL,3999
+PROD-018,Saree,Fashion,Ethnic,Fabindia,2999
+PROD-019,Nescafe Coffee,Groceries,Beverages,Nestle,350
+PROD-020,Peter England Shirt,Fashion,Clothing,Peter England,999
